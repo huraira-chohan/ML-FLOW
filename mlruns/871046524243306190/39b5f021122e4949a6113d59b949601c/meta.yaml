@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/39b5f021122e4949a6113d59b949601c/artifacts
+end_time: 1758351334452
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: active
+run_id: 39b5f021122e4949a6113d59b949601c
+run_name: lyrical-goat-975
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758351333405
+status: 3
+tags: []
+user_id: Admin

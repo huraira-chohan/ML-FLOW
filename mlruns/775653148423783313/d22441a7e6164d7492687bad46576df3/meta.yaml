@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/775653148423783313/d22441a7e6164d7492687bad46576df3/artifacts
+deleted_time: 1758355067224
+end_time: 1758355016136
+entry_point_name: ''
+experiment_id: '775653148423783313'
+lifecycle_stage: deleted
+run_id: d22441a7e6164d7492687bad46576df3
+run_name: smiling-finch-891
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758355014134
+status: 4
+tags: []
+user_id: Admin

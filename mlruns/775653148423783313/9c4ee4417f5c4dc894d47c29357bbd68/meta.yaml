@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/775653148423783313/9c4ee4417f5c4dc894d47c29357bbd68/artifacts
+end_time: 1758355116004
+entry_point_name: ''
+experiment_id: '775653148423783313'
+lifecycle_stage: active
+run_id: 9c4ee4417f5c4dc894d47c29357bbd68
+run_name: rare-trout-864
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758355076340
+status: 3
+tags: []
+user_id: Admin

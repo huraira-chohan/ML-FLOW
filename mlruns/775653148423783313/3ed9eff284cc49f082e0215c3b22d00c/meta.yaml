@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/775653148423783313/3ed9eff284cc49f082e0215c3b22d00c/artifacts
+end_time: 1758355329325
+entry_point_name: ''
+experiment_id: '775653148423783313'
+lifecycle_stage: active
+run_id: 3ed9eff284cc49f082e0215c3b22d00c
+run_name: angry-grouse-497
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758355300615
+status: 3
+tags: []
+user_id: Admin

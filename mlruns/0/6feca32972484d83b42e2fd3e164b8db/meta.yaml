@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/6feca32972484d83b42e2fd3e164b8db/artifacts
+end_time: 1758337921756
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6feca32972484d83b42e2fd3e164b8db
+run_name: fun-shad-677
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758337920903
+status: 3
+tags: []
+user_id: Admin

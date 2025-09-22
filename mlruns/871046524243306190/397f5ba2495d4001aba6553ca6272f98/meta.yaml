@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/397f5ba2495d4001aba6553ca6272f98/artifacts
+end_time: 1758353093369
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: active
+run_id: 397f5ba2495d4001aba6553ca6272f98
+run_name: gregarious-moth-78
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758353091458
+status: 3
+tags: []
+user_id: Admin

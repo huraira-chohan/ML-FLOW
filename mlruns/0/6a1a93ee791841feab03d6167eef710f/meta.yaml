@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/6a1a93ee791841feab03d6167eef710f/artifacts
+end_time: 1758350583853
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6a1a93ee791841feab03d6167eef710f
+run_name: youthful-stoat-646
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758350582593
+status: 3
+tags: []
+user_id: Admin

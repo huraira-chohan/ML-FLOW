@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/775653148423783313/a37b2afd6a6f4feb8114ede32f8d2640/artifacts
+end_time: 1758354099958
+entry_point_name: ''
+experiment_id: '775653148423783313'
+lifecycle_stage: active
+run_id: a37b2afd6a6f4feb8114ede32f8d2640
+run_name: charming-koi-200
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758354098353
+status: 3
+tags: []
+user_id: Admin

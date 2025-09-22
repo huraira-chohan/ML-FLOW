@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/d236f8040c7d4200bbe0963e613b98cb/artifacts
+end_time: 1758352965052
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: active
+run_id: d236f8040c7d4200bbe0963e613b98cb
+run_name: resilient-pig-236
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758352963345
+status: 3
+tags: []
+user_id: Admin

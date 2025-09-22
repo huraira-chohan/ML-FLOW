@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/4fc070bfdc104a8aa253e441abb7d483/artifacts
+end_time: 1758351360701
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: active
+run_id: 4fc070bfdc104a8aa253e441abb7d483
+run_name: merciful-wasp-564
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758351360323
+status: 3
+tags: []
+user_id: Admin

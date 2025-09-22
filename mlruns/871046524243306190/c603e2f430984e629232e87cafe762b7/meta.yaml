@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/c603e2f430984e629232e87cafe762b7/artifacts
+end_time: 1758351706297
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: active
+run_id: c603e2f430984e629232e87cafe762b7
+run_name: unequaled-sloth-590
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758351705746
+status: 3
+tags: []
+user_id: Admin

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/2501cad569ac43209cc96d4fbf614639/artifacts
+end_time: 1758351237622
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: active
+run_id: 2501cad569ac43209cc96d4fbf614639
+run_name: fortunate-shad-923
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758351235953
+status: 3
+tags: []
+user_id: Admin

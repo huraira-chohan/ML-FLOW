@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/871046524243306190
+creation_time: 1758351234744
+experiment_id: '871046524243306190'
+last_update_time: 1758351234744
+lifecycle_stage: active
+name: wine_classification

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/a382d0e06f3e4c0795afd25adb67b3e6/artifacts
+end_time: 1758353014540
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: active
+run_id: a382d0e06f3e4c0795afd25adb67b3e6
+run_name: efficient-smelt-492
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758353012723
+status: 3
+tags: []
+user_id: Admin

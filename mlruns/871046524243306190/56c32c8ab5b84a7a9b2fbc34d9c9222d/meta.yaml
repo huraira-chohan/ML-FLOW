@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/56c32c8ab5b84a7a9b2fbc34d9c9222d/artifacts
+deleted_time: 1758352956997
+end_time: 1758352668317
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: deleted
+run_id: 56c32c8ab5b84a7a9b2fbc34d9c9222d
+run_name: ambitious-hare-780
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758352667221
+status: 4
+tags: []
+user_id: Admin

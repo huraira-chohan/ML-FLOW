@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/871046524243306190/ba160e01058c45c095660c11bd976040/artifacts
+end_time: 1758352897962
+entry_point_name: ''
+experiment_id: '871046524243306190'
+lifecycle_stage: active
+run_id: ba160e01058c45c095660c11bd976040
+run_name: luxuriant-sow-812
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758352891033
+status: 3
+tags: []
+user_id: Admin
