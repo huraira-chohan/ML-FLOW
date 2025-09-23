@@ -9,7 +9,7 @@ import seaborn as sns
 
 
 
-# 👇 Add these two lines at the top (after imports)
+
 mlflow.set_tracking_uri("http://127.0.0.1:8000")
 mlflow.set_experiment("huraira")
 
